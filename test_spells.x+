@@ -1,0 +1,11 @@
+# Bind variables to grimoire memory
+bind mana = 100
+bind primary = 🔥[Fire]
+
+# Cast using a bound variable
+cast primary + 💧[Water] => 💨[Steam]
+
+# Inspect memory & summon entities
+reveal all
+summon goblin::scout at (x: 50, y: 12)
+tick every 1.5s
